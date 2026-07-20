@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Letter For Subith</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Georgia',serif;
+}
+
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.55),
+rgba(0,0,0,.75)
+),
+url("images/love-pg.jpeg");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:flex-start;
+
+text-align:center;
+
+overflow-y:auto;
+overflow-x:hidden;
+
+padding:40px 20px;
+
+}
+
+
+
+.container{
+
+width:100%;
+max-width:900px;
+
+padding:30px;
+
+padding-bottom:100px;
+
+}
+
+
+
+h1{
+
+font-size:55px;
+
+color:#ffd700;
+
+margin-bottom:20px;
+
+animation:fade 2s;
+
+}
+
+
+
+.subtitle{
+
+font-size:25px;
+
+margin-bottom:30px;
+
+}
+
+
+
+.photo{
+
+width:220px;
+
+height:220px;
+
+object-fit:cover;
+
+border-radius:50%;
+
+border:5px solid white;
+
+box-shadow:0 10px 40px black;
+
+margin:20px;
+
+}
+
+
+
+.letter{
+
+background:rgba(255,255,255,.15);
+
+padding:35px;
+
+border-radius:25px;
+
+font-size:22px;
+
+line-height:1.8;
+
+backdrop-filter:blur(10px);
+
+text-align:left;
+
+margin-bottom:30px;
+
+}
+
+
+
+#text{
+
+white-space:pre-line;
+
+}
+
+
+
+button{
+
+margin-top:35px;
+
+padding:18px 45px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:50px;
+
+background:#ff1744;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+
+.heart{
+
+position:fixed;
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+
+
+@keyframes float{
+
+
+from{
+
+transform:translateY(100vh);
+
+opacity:1;
+
+}
+
+
+to{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+
+
+.footer{
+
+margin-top:30px;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="container">
+
+
+<h1>
+
+💌 Dear Subith...
+
+</h1>
+
+
+
+<div class="subtitle">
+
+A message from my heart ❤️
+
+</div>
+
+
+
+<img class="photo"
+src="images/fam.jpg">
+
+
+
+
+
+<div class="letter">
+
+<div id="text"></div>
+
+</div>
+
+
+
+
+<button onclick="nextPage()">
+
+Open Your Final Surprise 🎁
+
+</button>
+
+
+
+<div class="footer">
+
+Page 8 of 10
+
+</div>
+
+
+</div>
+
+
+
+
+
+<audio autoplay loop>
+
+<source src="music/love-song.mp3"
+type="audio/mp3">
+
+</audio>
+
+
+
+
+
+<script>
+
+
+let message=`
+
+Happy 40th Birthday, my love ❤️
+
+
+Forty years of your life...
+
+A journey filled with dreams,
+challenges, achievements and beautiful memories.
+
+
+Today I celebrate not only your birthday...
+
+I celebrate the amazing person you are.
+
+
+Thank you for being my husband,
+my best friend,
+my biggest support,
+and the wonderful father of our children.
+
+
+Thank you for every smile,
+every sacrifice,
+every little moment,
+and every memory we have created together.
+
+
+Watching you grow as a person,
+a husband and a father has been the greatest blessing.
+
+
+Life with you is my favourite adventure.
+
+
+I hope this birthday reminds you
+how loved and appreciated you truly are.
+
+
+May the next 40 years bring you happiness,
+health, success and endless reasons to smile.
+
+
+I love you today,
+tomorrow,
+and always ❤️
+
+
+Love,
+
+Nadhiya
+
+`;
+
+
+
+let index=0;
+
+
+
+function typeWriter(){
+
+
+if(index < message.length){
+
+
+document.getElementById("text").innerHTML +=
+message.charAt(index);
+
+
+index++;
+
+
+setTimeout(typeWriter,40);
+
+
+}
+
+
+}
+
+
+typeWriter();
+
+
+
+
+// floating hearts
+
+
+setInterval(()=>{
+
+
+let heart=document.createElement("div");
+
+
+heart.className="heart";
+
+
+heart.innerHTML="❤️";
+
+
+heart.style.left=Math.random()*100+"vw";
+
+
+heart.style.animationDuration=
+(5+Math.random()*5)+"s";
+
+
+document.body.appendChild(heart);
+
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},8000);
+
+
+
+},500);
+
+
+
+
+
+function nextPage(){
+
+window.location.href="page9.html";
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

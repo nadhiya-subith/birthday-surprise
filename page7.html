@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Wishes - Subith</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.65),
+rgba(0,0,0,.85)
+),
+url("images/video.jpeg");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+color:white;
+text-align:center;
+
+overflow-y:auto;
+overflow-x:hidden;
+
+}
+
+.container{
+
+max-width:1200px;
+margin:auto;
+
+padding:30px;
+
+padding-bottom:100px;
+
+}
+
+
+
+h1{
+
+font-size:55px;
+color:#ffd700;
+margin-top:20px;
+
+}
+
+
+
+.subtitle{
+
+font-size:25px;
+margin:20px;
+
+}
+
+
+
+.intro{
+
+background:rgba(255,255,255,.12);
+
+padding:25px;
+
+border-radius:20px;
+
+font-size:21px;
+
+line-height:1.7;
+
+max-width:900px;
+
+margin:20px auto;
+
+}
+
+
+
+.video-grid{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:40px;
+
+}
+
+
+
+.video-card{
+
+background:rgba(255,255,255,.15);
+
+padding:20px;
+
+border-radius:25px;
+
+width:300px;
+
+backdrop-filter:blur(10px);
+
+}
+
+
+
+.video-card h2{
+
+color:#ffd700;
+
+margin-bottom:15px;
+
+}
+
+
+
+.video-card p{
+
+font-size:18px;
+
+margin-bottom:15px;
+
+}
+
+
+
+video{
+
+width:100%;
+
+border-radius:15px;
+
+}
+
+
+
+button{
+
+margin-top:40px;
+
+padding:18px 40px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:20px;
+
+background:#ff1744;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+.hidden{
+
+display:none;
+
+}
+
+
+
+.unlock{
+
+font-size:28px;
+
+color:#ffd700;
+
+margin-top:30px;
+
+}
+
+video{
+
+width:100%;
+height:auto;
+
+display:block;
+
+border-radius:15px;
+
+}
+
+.video-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:25px;
+
+margin-top:40px;
+
+}
+
+.footer{
+
+margin-top:40px;
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="container">
+
+
+<h1>
+
+🎥 Birthday Wishes For You
+
+</h1>
+
+
+
+<div class="subtitle">
+
+Messages from the people who love and celebrate you ❤️
+
+</div>
+
+
+
+
+<div class="intro">
+
+A person is not remembered only by what they achieve...
+
+<br><br>
+
+They are remembered by the people whose lives they touched.
+
+<br><br>
+
+Today, everyone has something special to tell you.
+
+</div>
+
+
+
+
+
+<div class="video-grid">
+
+
+
+<div class="video-card">
+
+<h2>
+❤️ Friends Who Never Forgot
+</h2>
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/Dinesh.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+
+
+
+<div class="video-card">
+
+<h2>
+🤝 Friends Who Never Forgot
+</h2>
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/sofi.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+
+
+
+
+<div class="video-card">
+
+<h2>
+🏆 Friends Who Never Forgot
+</h2>
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/naveen.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+
+
+
+
+<div class="video-card">
+
+<h2>
+👧 Friends Through Every Chapter
+</h2>
+
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/sowmyaAnanya.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+
+
+
+
+<div class="video-card">
+
+<h2>
+💼 Family Near and Far
+</h2>
+
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/chinnu.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+<div class="video-card">
+
+<h2>
+💼 Family Near and Far
+</h2>
+
+<p>
+A message from family.
+</p>
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/chandu.mp4"
+type="video/mp4">
+
+</video>
+
+
+</div>
+
+<div class="video-card">
+
+<h2>
+💼 Friends Who Never Forgot
+</h2>
+
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/sundar.mp4"
+type="video/mp4">
+
+</video>
+
+
+</div>
+
+<div class="video-card">
+
+<h2>
+💼 Friends Through Every Chapter
+</h2>
+
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/divKar.mp4"
+type="video/mp4">
+
+</video>
+
+
+</div>
+<div class="video-card">
+
+<h2>
+💼 Friends Through Every Chapter
+</h2>
+
+
+
+<video controls onclick="watchedVideo()">
+
+<source src="videos/athul.mp4"
+type="video/mp4">
+
+</video>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div id="unlockMessage"
+class="unlock hidden">
+
+
+❤️ All messages unlocked ❤️
+
+<br><br>
+
+But one final message is waiting...
+
+</div>
+
+
+
+
+<button onclick="nextPage()">
+
+Continue ➜
+
+</button>
+
+
+
+
+<div class="footer">
+
+Page 7 of 10
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+let videosWatched=0;
+
+
+function watchedVideo(){
+
+
+videosWatched++;
+
+
+if(videosWatched>=5){
+
+
+document.getElementById("unlockMessage")
+.classList.remove("hidden");
+
+
+}
+
+
+}
+
+
+
+function nextPage(){
+
+window.location.href="page8.html";
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

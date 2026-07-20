@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Subith - Champion Legacy</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+
+    margin:0;
+
+    background:
+linear-gradient(
+rgba(0,70,0,0.25),
+rgba(0,0,0,0.55)
+),
+url("images/cricket.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    color:white;
+
+    text-align:center;
+
+    overflow-x:hidden;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+.container{
+
+max-width:1100px;
+margin:auto;
+padding:30px;
+
+}
+
+
+h1{
+
+font-size:50px;
+margin-top:20px;
+color:#ffd700;
+
+animation:fadeDown 2s;
+
+}
+
+
+h2{
+
+margin-top:25px;
+font-size:30px;
+
+}
+
+
+.subtitle{
+
+font-size:25px;
+margin:20px;
+
+}
+
+
+.story{
+
+font-size:20px;
+line-height:1.8;
+max-width:900px;
+margin:30px auto;
+
+background:rgba(255,255,255,.1);
+padding:25px;
+border-radius:20px;
+
+}
+
+
+.counter{
+
+font-size:55px;
+font-weight:bold;
+color:#ffd700;
+margin:20px;
+
+}
+
+
+.cards{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:30px;
+
+}
+
+
+.card{
+
+background:rgba(255,255,255,.15);
+padding:25px;
+border-radius:20px;
+width:250px;
+
+backdrop-filter:blur(10px);
+
+}
+
+
+.card h3{
+
+font-size:28px;
+margin-bottom:15px;
+
+}
+
+
+video{
+
+width:100%;
+border-radius:15px;
+margin-top:15px;
+
+}
+
+
+button{
+
+margin-top:40px;
+padding:16px 35px;
+
+border:none;
+border-radius:50px;
+
+background:#ffd700;
+color:#000;
+
+font-size:20px;
+cursor:pointer;
+
+}
+
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+
+.confetti{
+
+position:fixed;
+top:-20px;
+width:12px;
+height:12px;
+
+animation:fall 4s linear;
+
+}
+
+
+@keyframes fall{
+
+to{
+
+transform:translateY(110vh) rotate(720deg);
+
+}
+
+}
+
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+transform:translateY(-50px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+.footer{
+
+margin-top:40px;
+font-size:18px;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+THE CHAMPION'S LEGACY
+</h1>
+
+
+<h2>
+Some people play the game.<br>
+Some people change the game.
+</h2>
+
+
+<div class="story">
+
+<p>
+Winning a match is unforgettable.<br><br>
+
+Winning a tournament is exciting.<br><br>
+
+But the greatest achievement is not found on a scoreboard...
+<br><br>
+
+It is found in the people whose lives you have touched.
+<br><br>
+
+Through football, cricket, friendships and every challenge,
+you have inspired people around you.
+<br><br>
+
+Today we celebrate not just the player...
+<br><br>
+
+<strong>
+We celebrate the person behind the player.
+</strong>
+
+</p>
+
+</div>
+
+
+<h2>
+Lives You Have Touched
+</h2>
+
+
+<p>
+Teammates, friends and people who became part of your journey
+</p>
+
+
+
+<h2>
+Messages From Your Teammates
+</h2>
+
+
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Cricket</h3>
+
+<p>
+Memories, matches and friendship.
+</p>
+
+<video controls>
+
+<source src="videos/smaTeam.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Cricket</h3>
+
+<p>
+Another teammate wants to celebrate you.
+</p>
+
+<video controls>
+
+<source src="videos/stirling1.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Cricket</h3>
+
+<p>
+Because champions are remembered by people.
+</p>
+
+<video controls>
+
+<source src="videos/stirling2.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+
+</div>
+
+
+
+<div class="story">
+
+<h2>
+The Real Trophy
+</h2>
+
+<p>
+
+🏏 Every Match Had a Story...<br>
+Every Run Had a Memory...<br>
+Every Victory Inspired Someone...<br><br>
+
+But friendship, kindness and memories stay forever.
+
+<br><br>
+
+<strong>
+Happy 40th Birthday, Subith!
+</strong>
+
+</p>
+
+</div>
+
+
+
+<button onclick="nextPage()">
+
+Continue The Journey 
+
+</button>
+
+
+
+
+</div>
+
+
+
+<script>
+
+
+// Animated Counter
+
+let number=0;
+
+let target=100;
+
+
+let timer=setInterval(()=>{
+
+number+=2;
+
+document.getElementById("count").innerHTML=number+"+";
+
+if(number>=target){
+
+clearInterval(timer);
+
+}
+
+},30);
+
+
+
+// Go next page
+
+function nextPage(){
+
+window.location.href="page4.html";
+
+}
+
+
+// Confetti
+
+function confetti(){
+
+for(let i=0;i<100;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.background=
+`hsl(${Math.random()*360},100%,50%)`;
+
+c.style.animationDuration=
+(2+Math.random()*3)+"s";
+
+
+document.body.appendChild(c);
+
+
+setTimeout(()=>{
+
+c.remove();
+
+},5000);
+
+
+}
+
+}
+
+
+// Start confetti after loading
+
+setTimeout(confetti,2000);
+
+
+</script>
+
+
+</body>
+
+</html>

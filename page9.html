@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Subith</title>
+
+<style>
+
+body{
+
+    margin:0;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:
+    linear-gradient(
+        rgba(40,0,0,0.55),
+        rgba(0,0,0,0.80)
+    ),
+    url("images/finale-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    color:white;
+
+    text-align:center;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h1{
+    font-size:50px;
+    color:#FFD700;
+}
+
+h2{
+    color:#ffb703;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    margin-top:30px;
+    line-height:1.8;
+    font-size:22px;
+}
+
+button{
+    margin-top:35px;
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    background:#ff1744;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#finalMessage{
+    display:none;
+    margin-top:40px;
+    animation:fadeIn 2s;
+}
+
+.big{
+    font-size:45px;
+    color:#FFD700;
+    margin:20px 0;
+}
+
+.footer{
+    margin-top:60px;
+    font-size:18px;
+    opacity:.8;
+}
+
+.confetti{
+    position:fixed;
+    width:10px;
+    height:10px;
+    top:-10px;
+    animation:fall 4s linear forwards;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 Happy 40th Birthday 🎉</h1>
+
+<h2>Dear Subith ❤️</h2>
+
+<div class="card">
+
+<p>
+
+You've completed every challenge.
+
+</p>
+
+<p>
+
+You've unlocked wonderful memories.
+
+</p>
+
+<p>
+
+You've heard heartfelt wishes from family and friends.
+
+</p>
+
+<p>
+
+Most importantly...
+
+You've been reminded how deeply you are loved.
+
+</p>
+
+<button onclick="finishJourney()">
+
+Finish My Birthday Journey
+
+</button>
+
+</div>
+
+<div id="finalMessage">
+
+<div class="card">
+
+<h2>🏆 Mission Complete!</h2>
+
+<p>
+
+The greatest achievement in life isn't measured by trophies...
+
+</p>
+
+<p>
+
+It's measured by the smiles you've created,
+
+the people you've inspired,
+
+and the love you've shared.
+
+</p>
+
+<div class="big">
+
+❤️ NOW TURN AROUND ❤️
+
+</div>
+
+<p>
+
+Your biggest birthday surprise is waiting for you.
+
+🎁🎂🎈
+
+</p>
+
+<br>
+
+<p>
+
+Happy 40th Birthday, my love.
+
+</p>
+
+<p>
+
+With all my love,
+
+</p>
+
+<h2>❤️ Nadhiya ❤️</h2>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+Made with ❤️ especially for your 40th Birthday
+
+</div>
+
+</div>
+
+<script>
+
+function finishJourney(){
+
+    document.getElementById("finalMessage").style.display="block";
+
+    createConfetti();
+
+    window.scrollTo({
+        top:document.body.scrollHeight,
+        behavior:"smooth"
+    });
+
+}
+
+function createConfetti(){
+
+    for(let i=0;i<150;i++){
+
+        let confetti=document.createElement("div");
+
+        confetti.className="confetti";
+
+        confetti.style.left=Math.random()*100+"vw";
+
+        confetti.style.backgroundColor=
+        `hsl(${Math.random()*360},100%,50%)`;
+
+        confetti.style.animationDuration=
+        (2+Math.random()*3)+"s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(()=>{
+            confetti.remove();
+        },5000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Balloon Challenge</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+
+background:linear-gradient(#87CEEB,#cceeff);
+min-height:100vh;
+overflow:hidden;
+text-align:center;
+
+}
+
+h1{
+
+margin-top:30px;
+font-size:45px;
+color:#003366;
+
+}
+
+.subtitle{
+
+font-size:22px;
+margin-top:20px;
+line-height:1.7;
+padding:0 20px;
+color:#222;
+
+}
+
+#message{
+
+margin-top:30px;
+font-size:28px;
+font-weight:bold;
+min-height:90px;
+color:#d6336c;
+
+}
+
+.balloon-area{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+
+}
+
+.balloon{
+
+font-size:75px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.balloon:hover{
+
+transform:scale(1.2);
+
+}
+
+.pop{
+
+animation:pop .4s forwards;
+
+}
+
+@keyframes pop{
+
+100%{
+
+transform:scale(0);
+opacity:0;
+
+}
+
+}
+
+#videoSection{
+
+display:none;
+margin-top:40px;
+
+}
+
+video{
+
+width:90%;
+max-width:700px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+
+}
+
+button{
+
+padding:15px 35px;
+font-size:20px;
+margin-top:30px;
+border:none;
+border-radius:40px;
+background:#ff4081;
+color:white;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#e91e63;
+
+}
+
+.confetti{
+
+position:fixed;
+width:10px;
+height:10px;
+top:-20px;
+animation:fall 4s linear forwards;
+
+}
+
+@keyframes fall{
+
+to{
+
+transform:translateY(110vh) rotate(720deg);
+
+}
+
+}
+
+.footer{
+
+margin-top:30px;
+font-size:18px;
+color:#444;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎈 Balloon Challenge 🎈</h1>
+
+<p class="subtitle">
+
+One balloon hides your first birthday surprise.<br>
+
+Pop the balloons until you discover it!
+
+</p>
+
+<div id="message"></div>
+
+<div class="balloon-area">
+
+<div class="balloon" onclick="popBalloon(this,1)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,2)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,3)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,4)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,5)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,6)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,7)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,8)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,9)">🎈</div>
+<div class="balloon" onclick="popBalloon(this,10)">🎈</div>
+
+</div>
+
+<div id="videoSection">
+
+<h2>🎥 You've unlocked your first surprise!</h2>
+
+<p style="margin:20px;font-size:22px;">
+A very special person has something to tell you...
+</p>
+
+
+<br>
+
+<button onclick="nextPage()">
+
+Continue Your Adventure ➜
+
+</button>
+
+</div>
+
+
+
+<script>
+
+const wrongMessages=[
+
+"😂 Oops! Not this balloon!",
+"⚽ Maybe football isn't helping today!",
+"😄 Nice try...keep looking!",
+"🎂 Almost! Try another one!",
+"🤣 This balloon was just full of hot air!",
+"🏆 Champions never give up!",
+"🎁 The surprise is hiding somewhere else!",
+"🎈 Pop another balloon!",
+"❤️ Keep going!"
+
+];
+
+function popBalloon(balloon,number){
+
+balloon.classList.add("pop");
+
+setTimeout(()=>{
+
+balloon.style.visibility="hidden";
+
+},300);
+
+if(number===7){
+
+document.getElementById("message").innerHTML="🎉 Congratulations! You found today's first surprise!";
+
+confetti();
+
+document.getElementById("videoSection").style.display="block";
+
+}else{
+
+let random=wrongMessages[Math.floor(Math.random()*wrongMessages.length)];
+
+document.getElementById("message").innerHTML=random;
+
+}
+
+}
+
+function confetti(){
+
+for(let i=0;i<180;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.backgroundColor=`hsl(${Math.random()*360},100%,50%)`;
+
+c.style.animationDuration=(2+Math.random()*3)+"s";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+
+c.remove();
+
+},5000);
+
+}
+
+}
+
+function nextPage(){
+
+window.location.href="page3.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

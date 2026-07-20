@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Heart Hunt - Subith Birthday</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.6),
+rgba(0,0,0,.8)
+),
+url("images/heart-background.jpg");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+text-align:center;
+
+overflow:hidden;
+
+}
+
+
+.container{
+
+max-width:1000px;
+
+margin:auto;
+
+padding:30px;
+
+}
+
+
+h1{
+
+font-size:55px;
+
+color:#ff4d6d;
+
+margin-top:20px;
+
+}
+
+
+
+.subtitle{
+
+font-size:25px;
+
+margin:20px;
+
+}
+
+
+
+.message{
+
+font-size:24px;
+
+background:rgba(255,255,255,.12);
+
+padding:25px;
+
+border-radius:20px;
+
+margin:25px auto;
+
+max-width:800px;
+
+line-height:1.7;
+
+}
+
+
+
+.counter{
+
+font-size:35px;
+
+color:#ffd700;
+
+}
+
+
+
+.heart{
+
+position:absolute;
+
+font-size:45px;
+
+cursor:pointer;
+
+animation:pulse 2s infinite;
+
+transition:.3s;
+
+}
+
+
+
+.heart:hover{
+
+transform:scale(1.4);
+
+}
+
+
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+}
+
+
+
+.hidden{
+
+display:none;
+
+}
+
+
+
+button{
+
+margin-top:30px;
+
+padding:18px 40px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff1744;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+.final{
+
+font-size:28px;
+
+color:#ffd700;
+
+}
+
+
+
+.confetti{
+
+position:fixed;
+
+width:10px;
+
+height:10px;
+
+top:-10px;
+
+animation:fall 4s linear;
+
+}
+
+
+@keyframes fall{
+
+to{
+
+transform:translateY(110vh) rotate(720deg);
+
+}
+
+}
+
+
+.footer{
+
+margin-top:40px;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="container">
+
+
+<h1>
+
+❤️ HEART HUNT ❤️
+
+</h1>
+
+
+<div class="subtitle">
+
+Five hearts are hidden...
+
+Can you find the love behind them?
+
+</div>
+
+
+
+<div class="message">
+
+
+Every heart hides a small piece of our story.
+
+<br><br>
+
+Find them all to unlock your special message.
+
+</div>
+
+
+
+<div class="counter">
+
+Hearts Found:
+<span id="count">0</span>/5
+
+</div>
+
+
+
+<!-- Hidden Hearts -->
+
+
+<div class="heart" 
+style="top:20%;left:15%;"
+onclick="findHeart(this,1)">
+❤️
+</div>
+
+
+<div class="heart"
+style="top:40%;left:75%;"
+onclick="findHeart(this,2)">
+❤️
+</div>
+
+
+<div class="heart"
+style="top:70%;left:25%;"
+onclick="findHeart(this,3)">
+❤️
+</div>
+
+
+<div class="heart"
+style="top:65%;left:80%;"
+onclick="findHeart(this,4)">
+❤️
+</div>
+
+
+<div class="heart"
+style="top:30%;left:50%;"
+onclick="findHeart(this,5)">
+❤️
+</div>
+
+
+
+
+<div id="loveMessage" class="message hidden">
+
+</div>
+
+
+
+
+<button id="next" 
+class="hidden"
+onclick="nextPage()">
+
+Open The Next Surprise ➜
+
+</button>
+
+
+
+<div class="footer">
+
+Page 6 of 10
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+let found=0;
+
+
+let messages=[
+
+"❤️ Thank you for being my biggest supporter.",
+
+"❤️ Thank you for every laugh and every memory.",
+
+"❤️ Thank you for being an amazing father.",
+
+"❤️ Thank you for standing beside me through everything.",
+
+"❤️ My favourite place is always beside you."
+
+];
+
+
+
+function findHeart(element,id){
+
+
+element.style.display="none";
+
+
+found++;
+
+
+document.getElementById("count").innerHTML=found;
+
+
+
+document.getElementById("loveMessage").innerHTML+=
+
+"<br>"+messages[id-1];
+
+
+
+document.getElementById("loveMessage")
+.classList.remove("hidden");
+
+
+
+if(found===5){
+
+
+document.getElementById("loveMessage").innerHTML+=
+
+`
+
+<br><br>
+
+<div class="final">
+
+💖 All Hearts Found 💖
+
+<br><br>
+
+You unlocked the biggest secret...
+
+<br>
+
+You are loved more than words can say.
+
+</div>
+
+`;
+
+
+
+document.getElementById("next")
+.classList.remove("hidden");
+
+
+
+confetti();
+
+
+}
+
+
+
+}
+
+
+
+
+function nextPage(){
+
+window.location.href="page7.html";
+
+}
+
+
+
+
+
+function confetti(){
+
+
+for(let i=0;i<150;i++){
+
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+
+c.style.left=Math.random()*100+"vw";
+
+
+c.style.background=
+
+`hsl(${Math.random()*360},100%,50%)`;
+
+
+c.style.animationDuration=
+
+(2+Math.random()*3)+"s";
+
+
+document.body.appendChild(c);
+
+
+setTimeout(()=>{
+
+c.remove();
+
+},5000);
+
+
+}
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

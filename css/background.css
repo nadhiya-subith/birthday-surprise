@@ -1,0 +1,175 @@
+/* ===========================================
+   GLOBAL BACKGROUND SETTINGS
+=========================================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    margin:0;
+    padding:0;
+
+    font-family:'Poppins',Arial,sans-serif;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+}
+
+
+/* ===========================================
+   PAGE 1 - Welcome
+=========================================== */
+
+.page1{
+
+    background-image:
+    linear-gradient(
+    rgba(20,0,0,.60),
+    rgba(0,0,0,.80)),
+    url("../images/background-home.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 2 - Balloon Game
+=========================================== */
+
+.page2{
+
+    background-image:
+    linear-gradient(
+    rgba(120,0,0,.35),
+    rgba(0,0,0,.75)),
+    url("../images/balloons-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 3 - Champion Legacy
+=========================================== */
+
+.page3{
+
+    background-image:
+    linear-gradient(
+    rgba(120,0,0,.50),
+    rgba(0,0,0,.80)),
+    url("../images/sports-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 4 - Sports Journey
+=========================================== */
+
+.page4{
+
+    background-image:
+    linear-gradient(
+    rgba(80,0,0,.50),
+    rgba(0,0,0,.82)),
+    url("../images/stadium-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 5 - Manchester United Quiz
+=========================================== */
+
+.page5{
+
+    background-image:
+    linear-gradient(
+    rgba(180,0,0,.45),
+    rgba(0,0,0,.80)),
+    url("../images/oldtrafford-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 6 - Heart Hunt
+=========================================== */
+
+.page6{
+
+    background-image:
+    linear-gradient(
+    rgba(100,0,30,.45),
+    rgba(0,0,0,.75)),
+    url("../images/hearts-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 7 - Video Gallery
+=========================================== */
+
+.page7{
+
+    background-image:
+    linear-gradient(
+    rgba(60,0,0,.60),
+    rgba(0,0,0,.82)),
+    url("../images/video-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 8 - Love Letter
+=========================================== */
+
+.page8{
+
+    background-image:
+    linear-gradient(
+    rgba(70,0,0,.45),
+    rgba(0,0,0,.80)),
+    url("../images/love-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 9 - Treasure Chest
+=========================================== */
+
+.page9{
+
+    background-image:
+    linear-gradient(
+    rgba(80,20,0,.50),
+    rgba(0,0,0,.82)),
+    url("../images/treasure-bg.jpg");
+
+}
+
+
+/* ===========================================
+   PAGE 10 - Grand Finale
+=========================================== */
+
+.page10{
+
+    background-image:
+    linear-gradient(
+    rgba(100,0,0,.40),
+    rgba(0,0,0,.75)),
+    url("../images/finale-bg.jpg");
+
+}
